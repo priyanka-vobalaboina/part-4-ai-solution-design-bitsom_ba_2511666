@@ -1,6 +1,9 @@
 # part-4-ai-solution-design-bitsom_ba_2511666
 Part 4: AI Solution Design – Suspicious Transaction Detection
 
+
+THE ANSWERS FOR ALL THE TASKS THAT REQUIRES DESCRIPTION ARE IN SOLUTION_REPORT.MD
+
 Domain: Finance
 
 Overview
